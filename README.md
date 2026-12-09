@@ -59,12 +59,10 @@ Dec 08 ai-github-code-reviewer[39640f2]: GitHub App auth shipped, 145 tests gree
 
 <div align="center">
 
-  <sub><b>LANGUAGES</b></sub><br/>
+  <h3>LANGUAGES</h3>
   <img src="https://skillicons.dev/icons?i=python,java,cpp,c" alt="Python, Java, C++, C" />
 
-  <br/><br/>
-
-  <sub><b>BACKEND &amp; DATA</b></sub><br/>
+  <h3>BACKEND &amp; DATA</h3>
   <img src="https://skillicons.dev/icons?i=fastapi,postgres,sqlite" alt="FastAPI, PostgreSQL, SQLite" /><br/>
   <img src="https://img.shields.io/badge/Pydantic-0d1117?style=flat-square&logo=pydantic&logoColor=3fb950" alt="Pydantic" />
   <img src="https://img.shields.io/badge/psycopg%203-0d1117?style=flat-square&logo=postgresql&logoColor=3fb950" alt="psycopg 3" />
@@ -73,18 +71,14 @@ Dec 08 ai-github-code-reviewer[39640f2]: GitHub App auth shipped, 145 tests gree
   <img src="https://img.shields.io/badge/Webhooks-0d1117?style=flat-square&logo=github&logoColor=3fb950" alt="Webhooks" />
   <img src="https://img.shields.io/badge/JWT-0d1117?style=flat-square&logo=jsonwebtokens&logoColor=3fb950" alt="JWT" />
 
-  <br/><br/>
-
-  <sub><b>AI &amp; LLM</b></sub><br/>
+  <h3>AI &amp; LLM</h3>
   <img src="https://img.shields.io/badge/Gemini%20API-0d1117?style=flat-square&logo=googlegemini&logoColor=58a6ff" alt="Gemini API" />
   <img src="https://img.shields.io/badge/Structured%20outputs-0d1117?style=flat-square&logo=json&logoColor=58a6ff" alt="Structured outputs" />
   <img src="https://img.shields.io/badge/Prompt%20engineering-0d1117?style=flat-square&logo=googlegemini&logoColor=58a6ff" alt="Prompt engineering" />
   <img src="https://img.shields.io/badge/LLM%20evals-0d1117?style=flat-square&logo=pytest&logoColor=58a6ff" alt="LLM evals" />
   <img src="https://img.shields.io/badge/Semgrep-0d1117?style=flat-square&logo=semgrep&logoColor=58a6ff" alt="Semgrep" />
 
-  <br/><br/>
-
-  <sub><b>INFRA &amp; TOOLS</b></sub><br/>
+  <h3>INFRA &amp; TOOLS</h3>
   <img src="https://skillicons.dev/icons?i=docker,githubactions,git,github,vscode" alt="Docker, GitHub Actions, Git, GitHub, VS Code" /><br/>
   <img src="https://img.shields.io/badge/Docker%20Compose-0d1117?style=flat-square&logo=docker&logoColor=d29922" alt="Docker Compose" />
   <img src="https://img.shields.io/badge/pytest-0d1117?style=flat-square&logo=pytest&logoColor=d29922" alt="pytest" />
@@ -110,13 +104,6 @@ Dec 08 ai-github-code-reviewer[39640f2]: GitHub App auth shipped, 145 tests gree
   <a href="mailto:mahapatrapradeep2007@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=d29922" alt="Email" /></a>
   <a href="https://linkedin.com/in/pradeepmahapatra"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzU4YTZmZiI+PHBhdGggZD0iTTIwLjQ1IDIwLjQ1aC0zLjU1di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4=" alt="LinkedIn" /></a>
   <a href="https://github.com/PradeepMahapatra"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=3fb950" alt="GitHub" /></a>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=PradeepMahapatra&label=PROFILE+VIEWS&color=d29922&style=flat-square" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/PradeepMahapatra?label=FOLLOWERS&style=flat-square&color=3fb950&labelColor=0d1117" alt="followers" />
 </div>
 
 <p align="center"><sub><code>$ exit</code> · process exited with code 0 · last heartbeat just now</sub></p>
