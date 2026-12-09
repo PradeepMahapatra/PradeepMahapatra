@@ -2,9 +2,10 @@
   <style>
     .t { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; fill: #c9d1d9; white-space: pre; }
     .k { fill: #8b949e; } .p { fill: #d29922; } .g { fill: #3fb950; } .r { fill: #f85149; } .b { fill: #58a6ff; }
-    .l { opacity: 0; animation: show 0.01s forwards; }
-    @keyframes show { to { opacity: 1; } }
-    .bar { animation: fill 6s linear forwards; }
+    /* visible by default; the animation only reveals lines in order where animations run */
+    .l { animation: show 0.01s both; }
+    @keyframes show { from { opacity: 0; } to { opacity: 1; } }
+    .bar { animation: fill 6s linear both; }
     @keyframes fill { from { width: 0; } to { width: 300px; } }
   </style>
   <rect width="440" height="330" rx="12" fill="#0d1117" stroke="#30363d"/>
@@ -22,7 +23,7 @@
   <text x="18" y="184" class="t k l" style="animation-delay:3.8s">  …</text>
 
   <rect x="18" y="200" width="300" height="10" rx="3" fill="#161b22"/>
-  <rect x="18" y="200" width="0" height="10" rx="3" fill="#3fb950" class="bar"/>
+  <rect x="18" y="200" width="300" height="10" rx="3" fill="#3fb950" class="bar"/>
   <text x="330" y="209" class="t k l" style="animation-delay:6s">10000/10000</text>
 
   <text x="18" y="238" class="t l" style="animation-delay:6.3s"><tspan class="k">  kills            </tspan>324</text>
