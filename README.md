@@ -1,78 +1,59 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Pradeep%20Kumar%20Mahapatra&fontSize=44&fontColor=ffffff&fontAlignY=35&desc=Backend%20%2B%20AI%20Systems&descAlignY=55&animation=fadeIn" />
-</div>
+<p align="center">
+  <img src="assets/terminal.svg" alt="Terminal: Pradeep's status, then a worker is killed and another resumes the run with nothing lost" width="100%" />
+</p>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=B.Tech+CSE+%40+SRM+Institute+of+Science+and+Technology;Building+backends+that+survive+crashes;Shipping+LLM+tools+with+real+evals;Python+%7C+FastAPI+%7C+PostgreSQL+%7C+Docker" alt="Typing SVG" />
+```yaml
+# pradeep.yaml
+name:        Pradeep Kumar Mahapatra
+studying:    B.Tech CSE @ SRM Institute of Science and Technology  # 2025 – 2029
+builds:      [backend systems, AI tooling]
+obsessed_with:
+  - what happens when the process dies halfway
+  - concurrency, idempotency, retries
+  - measuring LLM output instead of trusting it
+open_to:     backend / AI engineering internships
+reach:       linkedin.com/in/pradeepmahapatra · mahapatrapradeep2007@gmail.com
+```
 
-  <br><br>
+### ▍ systems status
 
-  <a href="https://linkedin.com/in/pradeepmahapatra" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:mahapatrapradeep2007@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</div>
+| | system | what it does | proof |
+|:-:|---|---|---|
+| 🟢 | **[durable-agent-engine](https://github.com/PradeepMahapatra/durable-agent-engine)** | Autosave for AI agents. Every finished step is checkpointed in Postgres; a crashed run resumes on another worker. | **10,000** workflows · **324** `SIGKILL`s · **0** lost · **0** duplicate side effects |
+| 🟢 | **[ai-github-code-reviewer](https://github.com/PradeepMahapatra/ai-github-code-reviewer)** | GitHub App: Semgrep flags issues, Gemini confirms them and writes the fix, inline on the PR. | **0.91** precision / recall · **145** tests · CI/CD to GHCR |
 
----
+<details>
+<summary><b>under the hood</b></summary>
+<br>
 
-## 👨‍💻 About Me
+**durable-agent-engine:** `FOR UPDATE SKIP LOCKED` claiming · heartbeat leases · fencing tokens · idempotency keys · exponential backoff with jitter · dead-letter queue · durable timers and human-approval signals · chaos benchmark
 
-- 🎓 B.Tech Computer Science student at **SRM Institute of Science and Technology**, Chennai (2025–2029)
-- ⚙️ I like the hard parts of backend work: concurrency, crash recovery, idempotency
-- 🤖 I build AI tools and **measure** them: precision, recall, cost per call
-- 🧠 Solving DSA problems on LeetCode
-- 🎯 Looking for **backend / AI engineering internships**
+**ai-github-code-reviewer:** HMAC-SHA256 webhooks · async processing with commit-level dedupe · GitHub App JWT auth · labeled PR benchmark with precision / recall / cost per review
 
----
+</details>
 
-## 🚀 Featured Projects
+### ▍ toolbox
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/PradeepMahapatra/durable-agent-engine">⚡ Durable Execution Engine</a></h3>
-      <b>Autosave for AI agents.</b> Multi-step agent workflows checkpoint every step in Postgres and resume on another worker after a crash.
-      <br><br>
-      🔥 <b>10,000 workflows, 324 worker kills, 0 lost runs, 0 duplicate side effects</b>
-      <br><br>
-      <code>SKIP LOCKED</code> · leases · fencing tokens · idempotency keys · retries · durable timers
-      <br><br>
-      <img src="https://skillicons.dev/icons?i=python,postgres,fastapi,docker" />
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/PradeepMahapatra/ai-github-code-reviewer">🔍 AI GitHub Code Reviewer</a></h3>
-      <b>A GitHub App that reviews pull requests.</b> Semgrep finds candidates, Gemini confirms them and writes a fix, comments land inline on the PR.
-      <br><br>
-      📊 <b>0.91 precision / recall on a labeled PR benchmark</b> (Semgrep alone: 0.31 recall)
-      <br><br>
-      HMAC webhooks · GitHub App JWT auth · 145 tests · CI/CD to GHCR
-      <br><br>
-      <img src="https://skillicons.dev/icons?i=python,fastapi,sqlite,docker,githubactions" />
-    </td>
-  </tr>
-</table>
+![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=d29922)
+![Java](https://img.shields.io/badge/Java-0d1117?style=flat-square&logo=openjdk&logoColor=d29922)
+![C++](https://img.shields.io/badge/C%2B%2B-0d1117?style=flat-square&logo=cplusplus&logoColor=d29922)
+![C](https://img.shields.io/badge/C-0d1117?style=flat-square&logo=c&logoColor=d29922)
+![SQL](https://img.shields.io/badge/SQL-0d1117?style=flat-square&logo=postgresql&logoColor=d29922)
+<br>
+![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=flat-square&logo=fastapi&logoColor=3fb950)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=3fb950)
+![SQLite](https://img.shields.io/badge/SQLite-0d1117?style=flat-square&logo=sqlite&logoColor=3fb950)
+![Pydantic](https://img.shields.io/badge/Pydantic-0d1117?style=flat-square&logo=pydantic&logoColor=3fb950)
+![Gemini](https://img.shields.io/badge/Gemini_API-0d1117?style=flat-square&logo=googlegemini&logoColor=3fb950)
+<br>
+![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=58a6ff)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0d1117?style=flat-square&logo=githubactions&logoColor=58a6ff)
+![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=58a6ff)
+![pytest](https://img.shields.io/badge/pytest-0d1117?style=flat-square&logo=pytest&logoColor=58a6ff)
+![Semgrep](https://img.shields.io/badge/Semgrep-0d1117?style=flat-square)
 
----
+### ▍ uptime
 
-## 💻 Tech Stack
+<img src="https://streak-stats.demolab.com/?user=PradeepMahapatra&hide_border=true&background=0d1117&ring=d29922&fire=d29922&currStreakLabel=d29922&sideNums=c9d1d9&currStreakNum=c9d1d9&sideLabels=8b949e&dates=8b949e&stroke=30363d" alt="GitHub streak" />
 
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,java,cpp,c&theme=dark" alt="Languages" />
-    <br><br>
-    <img src="https://skillicons.dev/icons?i=fastapi,postgres,sqlite,docker,githubactions,git,github,vscode&theme=dark" alt="Backend and tools" />
-  </a>
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PradeepMahapatra&theme=tokyonight" alt="Profile details" width="100%" />
-  <br>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=PradeepMahapatra&theme=tokyonight" alt="GitHub stats" height="180" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=PradeepMahapatra&theme=tokyonight" alt="Most-used languages" height="180" />
-  <br>
-  <img src="https://streak-stats.demolab.com/?user=PradeepMahapatra&theme=tokyonight&hide_border=true&background=00000000" alt="GitHub streak" />
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" />
+<sub>`$ uptime` · building since 2025, one crash at a time</sub>
