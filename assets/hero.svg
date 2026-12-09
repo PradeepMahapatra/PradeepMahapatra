@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="900" height="230" viewBox="0 0 900 230">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#161b22" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" x2="1">
+      <stop offset="0" stop-color="#3fb950" stop-opacity="0"/>
+      <stop offset="0.15" stop-color="#3fb950"/>
+      <stop offset="0.85" stop-color="#3fb950"/>
+      <stop offset="1" stop-color="#3fb950" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: pre; }
+    .name { font-size: 38px; font-weight: 700; fill: #e6edf3; letter-spacing: 1px; }
+    .sub { font-size: 16px; fill: #8b949e; }
+    .tag { font-size: 12px; fill: #8b949e; }
+    .amber { fill: #d29922; }
+    .green { fill: #3fb950; }
+    .pulse { stroke-dasharray: 1200; stroke-dashoffset: 1200; animation: draw 3.2s linear infinite; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    .dot { animation: beat 1.6s ease-in-out infinite; }
+    @keyframes beat { 0%,100% { opacity: 1; } 50% { opacity: 0.25; } }
+    .in { opacity: 0; animation: show 0.6s ease-out forwards; }
+    @keyframes show { to { opacity: 1; } }
+    .cur { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+
+  <rect width="900" height="230" rx="14" fill="#0d1117"/>
+  <rect width="900" height="230" rx="14" fill="url(#grid)"/>
+  <rect x="0.5" y="0.5" width="899" height="229" rx="14" fill="none" stroke="#30363d"/>
+
+  <text x="40" y="44" class="m tag">PID 2025 · <tspan class="green">●</tspan> running · lease held by <tspan class="amber">pradeep</tspan></text>
+  <circle cx="842" cy="40" r="6" fill="#3fb950" class="dot"/>
+  <text x="826" y="44" text-anchor="end" class="m tag">heartbeat</text>
+
+  <text x="40" y="104" class="m name in" style="animation-delay:0.2s"><tspan class="amber">&gt;</tspan> Pradeep Kumar Mahapatra<tspan class="cur amber">_</tspan></text>
+  <text x="40" y="136" class="m sub in" style="animation-delay:0.8s">backend + AI systems · software that survives crashes</text>
+
+  <polyline class="pulse" fill="none" stroke="url(#fade)" stroke-width="2" stroke-linejoin="round"
+    points="40,186 180,186 200,186 212,160 224,206 238,176 250,186 420,186 440,186 452,160 464,206 478,176 490,186 660,186 680,186 692,160 704,206 718,176 730,186 860,186"/>
+</svg>
