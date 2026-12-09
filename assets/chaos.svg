@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="440" height="330" viewBox="0 0 440 330">
+  <style>
+    .t { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; fill: #c9d1d9; white-space: pre; }
+    .k { fill: #8b949e; } .p { fill: #d29922; } .g { fill: #3fb950; } .r { fill: #f85149; } .b { fill: #58a6ff; }
+    .l { opacity: 0; animation: show 0.01s forwards; }
+    @keyframes show { to { opacity: 1; } }
+    .bar { animation: fill 6s linear forwards; }
+    @keyframes fill { from { width: 0; } to { width: 300px; } }
+  </style>
+  <rect width="440" height="330" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <rect width="440" height="30" rx="12" fill="#161b22"/>
+  <rect y="18" width="440" height="12" fill="#161b22"/>
+  <circle cx="18" cy="15" r="5" fill="#f85149"/><circle cx="34" cy="15" r="5" fill="#d29922"/><circle cx="50" cy="15" r="5" fill="#3fb950"/>
+  <text x="220" y="19" text-anchor="middle" class="t k" style="font-size:11px">bench/chaos.py</text>
+
+  <text x="18" y="56" class="t l" style="animation-delay:0.2s"><tspan class="p">$</tspan> python -m bench.chaos --runs 10000</text>
+  <text x="18" y="78" class="t k l" style="animation-delay:0.6s">  4 workers · SIGKILL one every 3s</text>
+  <text x="18" y="104" class="t l" style="animation-delay:1.2s"><tspan class="r">  ✗ SIGKILL</tspan> worker-2  <tspan class="k">(mid step 3/5)</tspan></text>
+  <text x="18" y="124" class="t l" style="animation-delay:1.8s"><tspan class="b">  ↻ resume </tspan> worker-3  <tspan class="k">from checkpoint</tspan></text>
+  <text x="18" y="144" class="t l" style="animation-delay:2.6s"><tspan class="r">  ✗ SIGKILL</tspan> worker-1  <tspan class="k">(mid step 2/5)</tspan></text>
+  <text x="18" y="164" class="t l" style="animation-delay:3.2s"><tspan class="b">  ↻ resume </tspan> worker-4  <tspan class="k">from checkpoint</tspan></text>
+  <text x="18" y="184" class="t k l" style="animation-delay:3.8s">  …</text>
+
+  <rect x="18" y="200" width="300" height="10" rx="3" fill="#161b22"/>
+  <rect x="18" y="200" width="0" height="10" rx="3" fill="#3fb950" class="bar"/>
+  <text x="330" y="209" class="t k l" style="animation-delay:6s">10000/10000</text>
+
+  <text x="18" y="238" class="t l" style="animation-delay:6.3s"><tspan class="k">  kills            </tspan>324</text>
+  <text x="18" y="258" class="t l" style="animation-delay:6.6s"><tspan class="k">  lost runs        </tspan><tspan class="g">0</tspan></text>
+  <text x="18" y="278" class="t l" style="animation-delay:6.9s"><tspan class="k">  duplicate emails</tspan><tspan class="g"> 0</tspan></text>
+  <text x="18" y="298" class="t l" style="animation-delay:7.2s"><tspan class="k">  wrong results    </tspan><tspan class="g">0</tspan></text>
+  <text x="18" y="318" class="t g l" style="animation-delay:7.6s">  ✓ all invariants held</text>
+</svg>
